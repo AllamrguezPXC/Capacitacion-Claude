@@ -1,0 +1,11 @@
+# Claude local settings (machine-specific)
+.claude/settings.local.json
+
+# Node
+node_modules/
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
